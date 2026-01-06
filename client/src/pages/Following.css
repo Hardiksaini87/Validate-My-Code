@@ -1,0 +1,111 @@
+ /* src/pages/Following.jsx */
+
+.following-page {
+  padding: 20px;
+  background: #1e1f26;
+  min-height: 100vh;
+  color: white;
+}
+
+.following-page h1 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.empty-message {
+  font-size: 1.2rem;
+  color: #aaa;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.pens-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.pen-card {
+  background: #2a2b33;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pen-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+}
+
+.pen-thumb {
+  position: relative;
+}
+
+.pen-thumb img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  opacity: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.3s ease;
+}
+
+.pen-card:hover .overlay {
+  opacity: 1;
+}
+
+.view-btn {
+  background: #06f;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.view-btn:hover {
+  background: #0050c8;
+}
+
+.pen-info {
+  padding: 12px 15px;
+}
+
+.pen-info h3 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.pen-info p {
+  font-size: 0.9rem;
+  color: #ccc;
+  margin-bottom: 8px;
+}
+
+.pen-stats {
+  display: flex;
+  justify-content: flex-start;
+  gap: 15px;
+  font-size: 0.9rem;
+  color: #bbb;
+}
+
+.pen-stats span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}

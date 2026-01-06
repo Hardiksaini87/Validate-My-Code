@@ -1,0 +1,9 @@
+/* client/src/components/PenEditorHeader.css */
+
+.codepen-logo {
+  height: 40px;
+  width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
